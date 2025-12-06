@@ -1,0 +1,10 @@
+
+命令：
+
+1. 创建项目：npm create vite@latest base5-jsx --template react
+运行过程中分别选择react，javascript类型
+
+2. 在项目根目录下运行npm install
+
+3. 最后项目代码ok之后，在项目根目录下运行 npm run dev运行项目
+
